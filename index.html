@@ -4,6 +4,16 @@
 @media(max-width:650px){.hero img{width:100%!important;max-width:220px!important;height:auto!important;aspect-ratio:auto!important;justify-self:start}}
 /* Four hero statistics */
 .stats>div>strong{font-family:Georgia,"Times New Roman",serif!important;color:#111!important;font-size:29px!important;font-weight:700!important;line-height:1.25!important;letter-spacing:-.6px}
+</style><style>
+/* Keep desktop portrait inside the hero grid */
+@media(min-width:651px){
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(24px,4vw,55px)}
+.hero>div{min-width:0}
+.hero img{width:100%!important;max-width:300px!important;height:auto!important;justify-self:end}
+.hero h1{font-size:clamp(26px,2.65vw,32px);white-space:normal;overflow-wrap:normal}
+}
+@media(min-width:1150px){.hero h1{white-space:nowrap}}
+@media(max-width:650px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><nav class="wrap"><a class="logo" href="#home">WAYMAC<span>.</span></a><button class="menu" aria-label="Open menu" aria-expanded="false">☰</button><div class="links"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#work">Portfolio</a><a href="#contact" class="navcontact">Contact</a></div></nav></header>
 <main class="wrap"><section id="home" class="hero"><div><p class="eyebrow"><i></i> AVAILABLE FOR REMOTE OPPORTUNITIES</p><h1>Community Support &amp;  Management Specialist<span>.</span></h1><p>I’m Michael Audu, also known as WayMac. I help prop firms build engaged communities, support traders and resolve concerns with clarity and professionalism.</p><div class="actions"><a class="button" href="#contact">Get in touch ↗</a><a class="textlink" href="#experience">View experience ↓</a></div></div><img src="./portrait.jpg" alt="Portrait of Michael Audu in a suit" width="694" height="776"></section>

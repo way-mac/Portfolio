@@ -10,3 +10,13 @@ article:hover{box-shadow:0 10px 28px rgba(30,24,18,.15)}
 @media(max-width:650px){.hero img{width:100%!important;max-width:220px!important;height:auto!important;aspect-ratio:auto!important;justify-self:start}}
 /* Four hero statistics */
 .stats>div>strong{font-family:Georgia,"Times New Roman",serif!important;color:#111!important;font-size:29px!important;font-weight:700!important;line-height:1.25!important;letter-spacing:-.6px}
+
+/* Keep desktop portrait inside the hero grid */
+@media(min-width:651px){
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(24px,4vw,55px)}
+.hero>div{min-width:0}
+.hero img{width:100%!important;max-width:300px!important;height:auto!important;justify-self:end}
+.hero h1{font-size:clamp(26px,2.65vw,32px);white-space:normal;overflow-wrap:normal}
+}
+@media(min-width:1150px){.hero h1{white-space:nowrap}}
+@media(max-width:650px){.hero{grid-template-columns:minmax(0,1fr)}}
